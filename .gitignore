@@ -1,0 +1,21 @@
+# Node, build and environment
+node_modules/
+dist/
+build/
+env/
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE/editor
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
